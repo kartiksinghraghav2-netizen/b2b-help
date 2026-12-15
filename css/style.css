@@ -3016,3 +3016,95 @@ button {
 @media(max-width:1050px){ .service-block { grid-template-columns:55px minmax(0,1fr) 190px 45px; gap:16px; } .service-visual { height:165px; } }
 @media(max-width:760px){ .hero-main-image { height:330px; border-width:5px; } .hero-image-visual::before { inset:12px -7px -9px 12px; } .service-block { grid-template-columns:36px minmax(0,1fr) 42px; gap:12px; padding:30px 22px; } .service-visual { grid-column:2/3; grid-row:2; height:175px; margin-top:6px; } .service-arrow { grid-column:3; grid-row:1; align-self:start; width:42px; height:42px; } .service-main { grid-column:2/3; } .work-large .work-placeholder,.work-placeholder { min-height:250px; } }
 @media(prefers-reduced-motion:reduce){ .service-visual img,.work-placeholder img { transition:none; } }
+
+
+/* BRAND WORDMARKS + CONSISTENT SERVICE PHOTOGRAPHY */
+.marketplace-card .marketplace-logo {
+    width: 100%;
+    height: 78px;
+    margin: 34px 0 20px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    border-radius: 14px;
+    background: #f7f9fc;
+    border: 1px solid rgba(7,26,58,.07);
+}
+.marketplace-logo .brand-wordmark {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -.055em;
+    line-height: 1;
+}
+.flipkart-logo .brand-wordmark { color: #2455d6; font-style: italic; }
+.flipkart-symbol {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px 10px 12px 12px;
+    background: #ffe500;
+    color: #1746c8;
+    font-size: 27px;
+    font-weight: 900;
+    font-style: italic;
+}
+.amazon-logo { position: relative; flex-direction: column; align-items: flex-start !important; justify-content: center !important; gap: 0 !important; }
+.amazon-logo .brand-wordmark { color: #171717; font-size: 31px; }
+.amazon-smile {
+    display: block;
+    width: 78px;
+    height: 10px;
+    margin: -1px 0 0 14px;
+    border-bottom: 3px solid #f59b22;
+    border-radius: 0 0 70% 70%;
+    transform: rotate(-5deg);
+}
+.myntra-logo .brand-wordmark { color: #24202a; font-size: 25px; }
+.myntra-symbol {
+    font-size: 38px;
+    line-height: 1;
+    font-weight: 900;
+    font-style: italic;
+    background: linear-gradient(135deg,#ff3f8e 15%,#ff8b28 52%,#b52b9d 88%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.meesho-logo .brand-wordmark { color: #570d48; font-size: 31px; letter-spacing: -.045em; }
+.service-page-hero .hero-center,
+.service-page-hero .floating-card { z-index: 2; }
+.service-block .service-visual {
+    position: relative;
+    width: 100%;
+    height: 176px;
+    overflow: hidden;
+    border-radius: 15px;
+    background: rgba(255,255,255,.18);
+    box-shadow: 0 12px 30px rgba(7,26,58,.12);
+}
+.service-block .service-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+.service-block:hover .service-visual img { transform: scale(1.055); }
+.marketplace-card .marketplace-logo { flex-shrink: 0; }
+@media (max-width: 1050px) {
+    .service-block .service-visual { height: 155px; }
+}
+@media (max-width: 760px) {
+    .service-block .service-visual {
+        grid-column: 2 / 3;
+        grid-row: 2;
+        height: 170px;
+        margin-top: 6px;
+    }
+    .marketplace-card .marketplace-logo { margin-top: 24px; }
+}
