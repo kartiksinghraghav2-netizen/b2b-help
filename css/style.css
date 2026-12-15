@@ -3116,3 +3116,76 @@ button {
     font-size: 11px;
     line-height: 1.65;
 }
+
+
+/* LEAD ENQUIRY FORM */
+.cta-box { align-items: stretch; }
+.cta-content { align-self: center; flex: 1 1 48%; }
+.cta-actions { flex: 0 1 430px; width: 100%; align-items: stretch; }
+.lead-form {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    display: grid;
+    gap: 9px;
+    padding: 26px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 18px;
+    background: rgba(255,255,255,.10);
+    box-shadow: 0 18px 50px rgba(0,0,0,.12);
+    backdrop-filter: blur(12px);
+}
+.lead-form-heading { display:flex; flex-direction:column; gap:4px; margin-bottom:8px; }
+.lead-form-heading strong { color:#fff; font-family:var(--font-heading); font-size:18px; }
+.lead-form-heading span { color:rgba(255,255,255,.68); font-size:12px; }
+.lead-form label { margin-top:4px; color:rgba(255,255,255,.84); font-size:11px; font-weight:700; }
+.lead-form input,.lead-form select {
+    width:100%;
+    min-height:44px;
+    padding:11px 13px;
+    border:1px solid rgba(255,255,255,.24);
+    border-radius:9px;
+    outline:none;
+    background:rgba(255,255,255,.97);
+    color:#10203b;
+    font:inherit;
+    font-size:13px;
+}
+.lead-form input:focus,.lead-form select:focus {
+    border-color:#8bb8ff;
+    box-shadow:0 0 0 3px rgba(139,184,255,.2);
+}
+.lead-submit { width:100%; justify-content:center; margin-top:8px; border:0; cursor:pointer; font:inherit; font-weight:800; }
+.lead-form-note { color:rgba(255,255,255,.58); font-size:10px; line-height:1.5; }
+.whatsapp-float {
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    z-index:1100;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:13px 18px;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:999px;
+    background:#159b58;
+    color:#fff;
+    box-shadow:0 12px 32px rgba(7,26,58,.24);
+    font-size:13px;
+    font-weight:800;
+    transition:transform .2s ease,box-shadow .2s ease;
+}
+.whatsapp-float:hover { transform:translateY(-3px); box-shadow:0 16px 38px rgba(7,26,58,.28); }
+.whatsapp-float svg { width:19px; height:19px; fill:currentColor; }
+@media(max-width:900px) {
+    .cta-box { flex-direction:column; align-items:stretch; gap:32px; padding:48px 34px; }
+    .cta-actions { flex:1 1 auto; max-width:560px; }
+}
+@media(max-width:600px) {
+    .lead-form { padding:20px; }
+    .whatsapp-float { right:14px; bottom:14px; padding:12px 15px; }
+    .whatsapp-float span { display:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+    .whatsapp-float { transition:none; }
+}
