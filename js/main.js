@@ -78,7 +78,33 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================================
-       2. HEADER SCROLL EFFECT
+       2. WHATSAPP ENQUIRY FORM
+       ===================================================== */
+    const enquiryForm = document.getElementById("lead-enquiry-form");
+    if (enquiryForm) {
+        enquiryForm.addEventListener("submit", event => {
+            event.preventDefault();
+            const formData = new FormData(enquiryForm);
+            const name = String(formData.get("name") || "").trim();
+            const business = String(formData.get("business") || "").trim();
+            const phone = String(formData.get("phone") || "").trim();
+            const service = String(formData.get("service") || "").trim();
+            if (!name || !phone || !service) return;
+            const message = [
+                "Hi B2B Help, I'd like to discuss your services.",
+                "",
+                "Name: " + name,
+                business ? "Business: " + business : "",
+                "Phone: " + phone,
+                "Service required: " + service
+            ].filter(Boolean).join("\n");
+            const whatsappUrl = "https://wa.me/918003769737?text=" + encodeURIComponent(message);
+            window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+        });
+    }
+
+    /* =====================================================
+       3. HEADER SCROLL EFFECT
        ===================================================== */
 
     const header = document.querySelector(".site-header");
