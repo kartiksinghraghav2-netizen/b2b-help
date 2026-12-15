@@ -2996,3 +2996,23 @@ button {
         min-height: 245px;
     }
 }
+
+
+/* VISUAL ENRICHMENT — PHOTO-LED SERVICE & WORK SECTIONS */
+.hero-image-visual { isolation: isolate; }
+.hero-main-image { width:100%; height:490px; object-fit:cover; object-position:center; border:8px solid rgba(255,255,255,.82); background:#eaf2ff; }
+.hero-image-visual::before { content:""; position:absolute; inset:22px -18px -18px 22px; z-index:-1; border-radius:28px; background:linear-gradient(135deg,rgba(23,105,255,.18),rgba(7,26,58,.08)); }
+.service-block { grid-template-columns:70px minmax(0,1fr) minmax(190px,250px) 55px; gap:22px; }
+.service-visual { position:relative; width:100%; height:190px; overflow:hidden; border-radius:15px; background:rgba(255,255,255,.14); box-shadow:0 12px 30px rgba(7,26,58,.12); }
+.service-visual img { width:100%; height:100%; display:block; object-fit:cover; transition:transform .5s ease; }
+.service-block:hover .service-visual img { transform:scale(1.06); }
+.service-light .service-visual { border:1px solid var(--border); }
+.work-placeholder { position:relative; min-height:260px; overflow:hidden; isolation:isolate; background:#e8effb; }
+.work-placeholder img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .65s ease; }
+.work-card:hover .work-placeholder img { transform:scale(1.045); }
+.work-placeholder::after { content:""; position:absolute; inset:45% 0 0; z-index:1; background:linear-gradient(transparent,rgba(7,26,58,.48)); pointer-events:none; }
+.visual-concept-label { position:absolute; z-index:2; left:18px; bottom:16px; padding:7px 10px; border:1px solid rgba(255,255,255,.4); border-radius:999px; background:rgba(7,26,58,.58); color:#fff; font-size:9px; font-weight:800; letter-spacing:.13em; backdrop-filter:blur(8px); }
+.work-large .work-placeholder { min-height:560px; }
+@media(max-width:1050px){ .service-block { grid-template-columns:55px minmax(0,1fr) 190px 45px; gap:16px; } .service-visual { height:165px; } }
+@media(max-width:760px){ .hero-main-image { height:330px; border-width:5px; } .hero-image-visual::before { inset:12px -7px -9px 12px; } .service-block { grid-template-columns:36px minmax(0,1fr) 42px; gap:12px; padding:30px 22px; } .service-visual { grid-column:2/3; grid-row:2; height:175px; margin-top:6px; } .service-arrow { grid-column:3; grid-row:1; align-self:start; width:42px; height:42px; } .service-main { grid-column:2/3; } .work-large .work-placeholder,.work-placeholder { min-height:250px; } }
+@media(prefers-reduced-motion:reduce){ .service-visual img,.work-placeholder img { transition:none; } }
