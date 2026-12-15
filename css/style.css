@@ -3191,6 +3191,10 @@ button {
 }
 
 
+.service-block.service-with-visual {
+    grid-template-columns: 55px minmax(0, 1fr) minmax(190px, 260px) 48px;
+}
+
 /* Five core marketplace capabilities */
 .marketplace-services { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .marketplace-services div { padding: 18px 12px; line-height: 1.45; }
